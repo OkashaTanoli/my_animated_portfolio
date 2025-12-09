@@ -4,7 +4,7 @@ import './copyright.css'
 function CopyRight() {
     return(
         <div className='copyRight'>
-            OKASHA_TANOLI copyright © 2023
+            Copyright © {new Date().getFullYear()}. All rights are reserved
         </div>
     )
 }
